@@ -1,0 +1,14 @@
+{
+  "configurations": [
+    {
+      "name": "Win32",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "D:/Download/raylib-6.2_win64_mingw-w64/raylib-6.2_win64_mingw-w64/include"
+      ],
+      "cStandard": "gnu17",
+      "intelliSenseMode": "windows-gcc-x64"
+    }
+  ],
+  "version": 4
+}
