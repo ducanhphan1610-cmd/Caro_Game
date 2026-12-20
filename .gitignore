@@ -1,0 +1,22 @@
+@'
+.vs/
+.vscode/
+*.slnx
+*.vcxproj*
+*.user
+*.suo
+*.exe
+*.dll
+*.lib
+*.obj
+*.o
+*.pdb
+*.ilk
+*.ipch
+*.tlog
+*.idb
+*.recipe
+*.lastbuildstate
+x64/
+build/
+'@ | Set-Content "$dst\.gitignore" -Encoding UTF8
